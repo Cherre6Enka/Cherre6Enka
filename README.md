@@ -1,16 +1,18 @@
-## Hi there 👋
+# [Alexander/Cherre6Enka]
 
-<!--
-**Cherre6Enka/Cherre6Enka** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Computer Engineering Student @ TSI**
+*Focusing on Low-Level Systems and Web Layout.*
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technical Profile
+* **Systems Programming:** C / C++ (Algorithms & Data Structures)
+* **Web Technologies:** HTML5 & CSS3 Architecture
+* **Computer Architecture:** Digital Logic Design & Circuit Analysis
+
+### Projects
+* **[My-First-Website](https://cherre6enka.github.io/First-Step-Web/)** — Refactored legacy web project.
+* **[QR-code-site](https://cherre6enka.github.io/qrcodeenergy/)** — Static web tool for QR generation.
+
+---
+`01010100 01010011 01001001`
